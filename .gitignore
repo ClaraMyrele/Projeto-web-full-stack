@@ -1,0 +1,13 @@
+# Dependências do Node 
+node_modules/
+
+# Variáveis de ambiente e senhas (Segurança)
+.env
+
+# Logs de erro do npm
+npm-debug.log*
+yarn-error.log*
+
+# Arquivos de sistema operacional (Mac/Windows)
+.DS_Store
+Thumbs.db

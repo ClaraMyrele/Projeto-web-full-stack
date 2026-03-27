@@ -1,0 +1,28 @@
+{
+  "development": {
+    "username": "root",
+    "password": "Clara159@",
+    "database": "redroute_db",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "define": {
+      "timestamps": true,
+      "underscored": true
+    }
+  },
+  "test": {
+    "username": "root",
+    "password": "Clara159@",
+    "database": "redroute_db_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "use_env_variable": "DATABASE_URL",
+    "dialect": "mysql",
+    "define": {
+      "timestamps": true,
+      "underscored": true
+    }
+  }
+}
